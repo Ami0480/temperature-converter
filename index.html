@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic Temperature Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="converter-box">
+      <h1 class="title">🔄 Dynamic Temperature Converter</h1>
+      <p id="formulaDisplay" class="formula">Formula: F = C &times; 1.8 + 32</p>
+
+      <!-- Primary Input Section (Dynamic) -->
+      <div class="input-group">
+        <label id="primaryLabel" for="primaryInput">Enter Celsius (°C):</label>
+        <input
+          type="number"
+          id="primaryInput"
+          placeholder="e.g., 25"
+          autofocus
+        />
+      </div>
+
+      <!-- Swap Button -->
+      <button id="swapButton" class="swap-btn">Swap Units (C ⇄ F)</button>
+
+      <!-- Result Output Section (Dynamic) -->
+      <div class="output-group">
+        <label id="resultLabel">Fahrenheit Result (°F):</label>
+        <!-- Read-only display for the result -->
+        <div id="resultOutput" class="result-display">---</div>
+      </div>
+
+      <p id="message" class="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
